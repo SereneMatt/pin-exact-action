@@ -1,10 +1,11 @@
 {
   "name": "@serenematt/pin-exact-action",
   "version": "0.1.2",
-  "description": "Fail CI when package.json versions are not pinned or Node versions drift",
+  "description": "Fail CI when package.json versions are not pinned or Node versions drift, and pin dependencies to their latest exact versions",
   "type": "module",
   "bin": {
-    "pin-exact-action": "bin/pin-exact-action.js"
+    "pin-exact-action": "bin/pin-exact-action.js",
+    "pin-exact": "bin/pin-exact.js"
   },
   "files": [
     "bin",
@@ -28,7 +29,12 @@
     "exact-versions",
     "tool-versions",
     "node",
-    "engines"
+    "engines",
+    "update",
+    "npm",
+    "pnpm",
+    "yarn",
+    "bun"
   ],
   "author": "SereneMatt",
   "license": "MIT",
